@@ -11,7 +11,7 @@
     {{- $home := .Site.Home.RelPermalink -}}
     {{- $links := slice (dict "key" "home" "url" $home "current" .IsHome) -}}
     {{- $links = $links | append (dict "key" "utas" "url" ("utas/" | relLangURL) "current" (eq .Section "utas")) -}}
-    {{- $community := "journey/step-3/" | relLangURL -}}
+    {{- $community := "community/" | relLangURL -}}
     {{- $links = $links | append (dict "key" "localCommunity" "url" $community "current" (strings.HasPrefix $.RelPermalink $community)) -}}
     {{- $links = $links | append (dict "key" "ictIndustry" "url" ("events/" | relLangURL) "current" (eq .Section "events")) -}}
     {{- range slice (slice "funTime" "/fun-fitness") (slice "happening" "/happening") -}}
