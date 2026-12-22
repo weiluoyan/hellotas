@@ -832,6 +832,21 @@ journeyStep3LibrariesPhoto3Alt: "图书馆工作人员在电脑前帮助一位�
 journeyStep3LibrariesPhoto4Alt: "图书馆活动上，三人站在传记书架前"
 tagCommunity: "社区"
 
+journeyStep3YeahNiceTitle: "Yeah Nice!"
+journeyStep3YeahNiceText: "Yeah Nice! 是一个位于霍巴特的社区，汇集了数字设计、软件开发及其他数字行业的从业者。社区通过轻松的咖啡交流会、简短主题分享和非正式社交聚会，为参与者提供分享想法、交流经验和建立职业联系的机会。对于 ICT 学生和应届毕业生来说，这些活动是了解塔斯马尼亚数字行业、认识当地专业人士、提升沟通能力以及拓展校园之外职业人脉的良好途径。我们 ICT Futures in Tasmania 项目组的成员也曾参加 Yeah Nice! 的交流活动，并与当地数字行业人士建立联系。"journeyStep3YeahNiceWhen: "活动日期和时间有所不同，请通过官方网站查看最新活动安排。"
+journeyStep3YeahNiceWhen: "活动日期和时间不固定，请查看官方网站了解最新活动安排。"
+journeyStep3YeahNiceWhere: "塔斯马尼亚霍巴特的不同活动场地。"
+journeyStep3YeahNiceWho: "数字设计师、开发人员及对数字行业感兴趣的人士。学生可联系活动组织者咨询参与方式。"
+journeyStep3YeahNiceJoinLabel: "如何参与："
+journeyStep3YeahNiceJoin: "通过官方网站登记参与意向，关注未来的活动信息。"
+journeyStep3YeahNiceLink: "yeahnice.com.au"
+journeyStep3YeahNicePhoto1Alt: "参与者在霍巴特 Yeah Nice! 交流活动中的合影"
+journeyStep3YeahNicePhoto2Alt: "参与者在霍巴特 Bevs 的户外区域聊天并交流"
+journeyStep3YeahNicePhoto3Alt: "ICT 学生参加 Yeah Nice! 交流活动时的集体合影"
+journeyStep3YeahNicePhoto4Alt: "参与者享受 Yeah Nice! 社交聚会的轻松氛围"
+journeyStep3YeahNiceLinkedInLabel: "LinkedIn"
+journeyStep3YeahNiceLinkedIn: "申请加入 Yeah Nice 社区群组"
+
 # UTAS page (#77)
 utasTitle: "探索 UTAS 校园生活"
 utasLead: "探索社团、参加活动，找到属于你的社区。"
