@@ -835,6 +835,21 @@ journeyStep3LibrariesPhoto3Alt: "A library staff member helping a visitor at a c
 journeyStep3LibrariesPhoto4Alt: "Three people standing in front of the biography shelves at a library event"
 tagCommunity: "COMMUNITY"
 
+journeyStep3YeahNiceTitle: "Yeah Nice!"
+journeyStep3YeahNiceText: "Yeah Nice! is a Hobart-based community that brings together people working in digital design, development and the wider digital industry. Its informal coffee catch-ups, lightning talks and social meetups provide a relaxed environment for sharing ideas, exchanging experiences and building professional connections. For ICT students and recent graduates, these gatherings offer a valuable opportunity to learn about Tasmania's digital industry, meet local professionals, build confidence in communication and expand their professional networks beyond university. Members of our ICT Futures in Tasmania project team have also attended a Yeah Nice! meetup, connecting with people from the local digital community."
+journeyStep3YeahNiceWhen: "Meetup dates and times vary. Check the official website for upcoming sessions."
+journeyStep3YeahNiceWhere: "Various venues around Hobart, Tasmania."
+journeyStep3YeahNiceWho: "Digital designers, developers and people interested in the digital industry. Students can contact the organisers about attending."
+journeyStep3YeahNiceJoinLabel: "How to get involved:"
+journeyStep3YeahNiceJoin: "Register your interest through the official website to stay informed about future events."
+journeyStep3YeahNiceLink: "yeahnice.com.au"
+journeyStep3YeahNicePhoto1Alt: "Participants smiling together at the Yeah Nice! meetup in Hobart"
+journeyStep3YeahNicePhoto2Alt: "Attendees chatting and networking outdoors at Bevs in Hobart"
+journeyStep3YeahNicePhoto3Alt: "ICT students taking a group photo at the Yeah Nice! meetup"
+journeyStep3YeahNicePhoto4Alt: "Participants enjoying the relaxed atmosphere at the Yeah Nice! social meetup"
+journeyStep3YeahNiceLinkedInLabel: "LinkedIn"
+journeyStep3YeahNiceLinkedIn: "Request to join the Yeah Nice group"
+
 # UTAS page (#77)
 utasTitle: "Discover UTAS Campus Life"
 utasLead: "Explore clubs, attend events, and find your community."

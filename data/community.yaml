@@ -384,3 +384,24 @@ sections:
                   - { name: "Currie Library", href: "https://libraries.tas.gov.au/locations/currie-library/", at: [-39.9300, 143.8540] }
                   - { name: "Whitemark Library", href: "https://libraries.tas.gov.au/locations/whitemark-library/", at: [-40.1210, 148.0180] }
                   - { name: "Bruny Online", href: "https://libraries.tas.gov.au/locations/bruny-online/", at: [-43.3180, 147.3200] }
+        
+        - id: yeah-nice
+          titleKey: journeyStep3YeahNiceTitle
+          tags:
+            - { key: tagTech, class: tag-normal }
+            - { key: tagNetworking, class: tag-free }
+          textKey: journeyStep3YeahNiceText
+
+          photos:
+            - { src: images/journey/yeah-nice/yeah-nice-01.jpg, altKey: journeyStep3YeahNicePhoto1Alt }
+            - { src: images/journey/yeah-nice/yeah-nice-02.jpg, altKey: journeyStep3YeahNicePhoto2Alt }
+            - { src: images/journey/yeah-nice/yeah-nice-03.jpg, altKey: journeyStep3YeahNicePhoto3Alt }
+            - { src: images/journey/yeah-nice/yeah-nice-04.jpg, altKey: journeyStep3YeahNicePhoto4Alt }
+
+          details:
+            - { labelKey: journeyStep2WhenLabel, valueKey: journeyStep3YeahNiceWhen }
+            - { labelKey: journeyStep2WhereLabel, valueKey: journeyStep3YeahNiceWhere }
+            - { labelKey: journeyStep3WhoLabel, valueKey: journeyStep3YeahNiceWho }
+            - { labelKey: journeyStep3YeahNiceJoinLabel, valueKey: journeyStep3YeahNiceJoin }
+            - { labelKey: journeyStep2LinkLabel, valueKey: journeyStep3YeahNiceLink, href: "https://www.yeahnice.com.au/" }
+            - { labelKey: journeyStep3YeahNiceLinkedInLabel, valueKey: journeyStep3YeahNiceLinkedIn, href: "https://www.linkedin.com/groups/9157845/" }
